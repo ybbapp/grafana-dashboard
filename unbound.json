@@ -593,12 +593,12 @@
                                             "0": {
                                                 "color": "#deb9bde6",
                                                 "index": 1,
-                                                "text": "DOWN \ua71c"
+                                                "text": "DOWN ꜜ"
                                             },
                                             "1": {
                                                 "color": "#bfd4bbe6",
                                                 "index": 0,
-                                                "text": "UP \ua71b"
+                                                "text": "UP ꜛ"
                                             }
                                         },
                                         "type": "value"
@@ -609,7 +609,7 @@
                                             "result": {
                                                 "color": "#deb9bde6",
                                                 "index": 2,
-                                                "text": "DOWN \ua71c"
+                                                "text": "DOWN ꜜ"
                                             }
                                         },
                                         "type": "special"
@@ -1336,7 +1336,6 @@
                 "y": 5
             },
             "id": 183,
-            "interval": "30m",
             "options": {
                 "legend": {
                     "calcs": [],
@@ -1364,8 +1363,7 @@
                     "queryType": "statsRange"
                 }
             ],
-            "timeFrom": "24h",
-            "title": "\u29c9 Live Clients",
+            "title": "⧉ Live Clients",
             "transformations": [
                 {
                     "id": "joinByField",
@@ -1421,7 +1419,6 @@
                 "y": 5
             },
             "id": 58,
-            "interval": "5m",
             "options": {
                 "displayMode": "lcd",
                 "maxVizHeight": 50,
@@ -1496,7 +1493,7 @@
                 }
             ],
             "type": "bargauge",
-            "title": "\u29c9 Response Time Percentiles"
+            "title": "⧉ Response Time Percentiles"
         },
         {
             "datasource": {
@@ -1593,7 +1590,6 @@
                 "y": 5
             },
             "id": 44,
-            "interval": "10m",
             "options": {
                 "legend": {
                     "calcs": [],
@@ -1633,7 +1629,7 @@
                 }
             ],
             "type": "timeseries",
-            "title": "\u29c9 Recursion Time"
+            "title": "⧉ Recursion Time"
         },
         {
             "datasource": {
@@ -1780,7 +1776,7 @@
                     "refId": "A"
                 }
             ],
-            "title": "\u29c9 Query Types",
+            "title": "⧉ Query Types",
             "type": "piechart"
         },
         {
@@ -1972,7 +1968,7 @@
                     "refId": "C"
                 }
             ],
-            "title": "\u29c9 Response",
+            "title": "⧉ Response",
             "type": "piechart"
         },
         {
@@ -2038,7 +2034,6 @@
             },
             "hideTimeOverride": false,
             "id": 177,
-            "interval": "5m",
             "options": {
                 "colorMode": "background",
                 "graphMode": "none",
@@ -2095,8 +2090,7 @@
                     "refId": "C"
                 }
             ],
-            "timeFrom": "24h",
-            "title": "\u29c9 Response Codes",
+            "title": "⧉ Response Codes",
             "transformations": [],
             "type": "stat"
         },
@@ -2166,7 +2160,6 @@
                 "y": 19
             },
             "id": 181,
-            "interval": "30m",
             "options": {
                 "legend": {
                     "calcs": [],
@@ -2194,8 +2187,7 @@
                     "queryType": "statsRange"
                 }
             ],
-            "timeFrom": "24h",
-            "title": "\u29c9 Queries",
+            "title": "⧉ Queries",
             "transformations": [],
             "type": "timeseries"
         },
@@ -2238,7 +2230,6 @@
                 "y": 19
             },
             "id": 179,
-            "interval": "5m",
             "options": {
                 "displayMode": "lcd",
                 "maxVizHeight": 50,
@@ -2270,7 +2261,7 @@
                     "refId": "A"
                 }
             ],
-            "title": "\u29c9 Top Clients",
+            "title": "⧉ Top Clients",
             "transformations": [
                 {
                     "id": "extractFields",
@@ -2412,7 +2403,6 @@
                 "y": 26
             },
             "id": 187,
-            "interval": "5m",
             "options": {
                 "cellHeight": "sm",
                 "footer": {
@@ -2442,8 +2432,7 @@
                     "queryType": "instant"
                 }
             ],
-            "timeFrom": "24h",
-            "title": "\u29c9 Top Client Queries",
+            "title": "⧉ Top Client Queries",
             "transformations": [
                 {
                     "id": "extractFields",
@@ -2632,7 +2621,6 @@
                 "y": 26
             },
             "id": 171,
-            "interval": "5m",
             "options": {
                 "cellHeight": "sm",
                 "footer": {
@@ -2663,8 +2651,7 @@
                     "queryType": "instant"
                 }
             ],
-            "timeFrom": "24h",
-            "title": "\u29c9 Live Queries",
+            "title": "⧉ Live Queries",
             "transformations": [
                 {
                     "id": "extractFields",
