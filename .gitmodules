@@ -1,0 +1,4 @@
+[submodule "exporters/mihomo-exporter"]
+	path = exporters/mihomo-exporter
+	url = git@github.com:ybbapp/mihomo-exporter.git
+	branch = main

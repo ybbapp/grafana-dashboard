@@ -6,8 +6,8 @@ A collection of custom Grafana dashboards for monitoring infrastructure and serv
 
 | File | Description |
 |------|-------------|
-| `unbound.json` | Unbound DNS resolver monitoring (Prometheus + VictoriaLogs) |
-| `nginx.json` | Nginx reverse proxy monitoring (VictoriaLogs + Prometheus) |
+| `dashboards/unbound.json` | Unbound DNS resolver monitoring (Prometheus + VictoriaLogs) |
+| `dashboards/nginx.json` | Nginx reverse proxy monitoring (VictoriaLogs + Prometheus) |
 
 ## Usage
 
@@ -17,8 +17,16 @@ A collection of custom Grafana dashboards for monitoring infrastructure and serv
 
 ## Data Sources
 
-- **Prometheus** — metrics collection (nginx-prometheus-exporter)
+- **Prometheus** — metrics collection
 - **VictoriaLogs** — log queries (via `victoriametrics-logs-datasource` plugin)
+
+## Exporters
+
+| Exporter | Repository | Description |
+|----------|-----------|-------------|
+| nginx-prometheus-exporter | [nginx/nginx-prometheus-exporter](https://github.com/nginx/nginx-prometheus-exporter) | Nginx stub_status metrics |
+| unbound-exporter | [letsencrypt/unbound_exporter](https://github.com/letsencrypt/unbound_exporter) | Unbound DNS resolver metrics |
+| mihomo-exporter | [ybbapp/mihomo-exporter](https://github.com/ybbapp/mihomo-exporter) | Mihomo (Clash Meta) proxy metrics (custom) |
 
 ## Nginx Log Format
 
